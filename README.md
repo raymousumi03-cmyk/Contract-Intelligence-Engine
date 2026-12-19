@@ -68,6 +68,4 @@ Contract_Intelligence_Engine/
 
    streamlit run app.py
 
-## Author
 
-Developed as a Generative AI and RAG project.

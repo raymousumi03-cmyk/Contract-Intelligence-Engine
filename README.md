@@ -1,3 +1,4 @@
+<img width="1892" height="897" alt="Screenshot 2026-12-19 122152" src="https://github.com/user-attachments/assets/06d02868-4472-4f5b-84eb-ed2a7b3ba59f" />
 
 # Contract Intelligence Engine
 
